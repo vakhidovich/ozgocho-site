@@ -1,0 +1,106 @@
+﻿<!DOCTYPE html>
+<html lang="ky">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Продукция — OZGOCHO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-mark">OZGOCHO</span><span class="brand-sub" data-i18n="brand_sub">Өзгөн күрүчү</span></a>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav">
+        <a href="index.html" data-i18n="nav_home">Башкы</a>
+        <a href="about.html" data-i18n="nav_about">Биз жөнүндө</a>
+        <a href="products.html" data-i18n="nav_products" class="active">Продукция</a>
+        <a href="videos.html" data-i18n="nav_videos">Видеолор</a>
+        <a href="index.html#gallery" data-i18n="nav_gallery">Галерея</a>
+        <a href="index.html#contact" data-i18n="nav_contact">Байланыш</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch">
+          <button class="lang-btn active" data-lang="ky">KG</button>
+          <button class="lang-btn" data-lang="ru">RU</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a class="admin-link" href="admin.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21a8 8 0 0 0-16 0"/><circle cx="12" cy="7" r="4"/></svg><span data-i18n="nav_admin">Админ</span></a>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero small">
+    <div class="page-hero-bg" style="background-image:url('assets/img/rice-lazer.jpg');"></div>
+    <div class="hero-overlay"></div>
+    <div class="container page-hero-content">
+      <p class="eyebrow" data-i18n="prod_eyebrow">ПРОДУКЦИЯ</p>
+      <h1 data-i18n="products_page_title">Биздин күрүч сорттору</h1>
+      <p data-i18n="products_page_lead">Ар бир сорт — Өзгөндүн жери менен күнүнүн даамы. Өзүңүзгө ылайыктуусун тандаңыз.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="products-grid">
+        <a class="product-card" href="product.html?id=lazer">
+          <div class="product-media"><img src="assets/img/rice-lazer.jpg" alt="Lazer rice" loading="lazy"><span class="product-tag">Premium</span></div>
+          <div class="product-body"><h3 data-i18n="p_lazer_name">Лазер күрүчү</h3><p data-i18n="p_lazer_short">Узун дан, аппак түс, бышканда бышатпайт.</p><div class="product-meta"><span>1 / 5 / 10 / 25 кг</span></div><span class="card-link" data-i18n="p_more">Толугураак &rarr;</span></div>
+        </a>
+        <a class="product-card" href="product.html?id=alanga">
+          <div class="product-media"><img src="assets/img/rice-alanga.jpg" alt="Alanga rice" loading="lazy"><span class="product-tag">Популярдуу</span></div>
+          <div class="product-body"><h3 data-i18n="p_alanga_name">Аланга күрүчү</h3><p data-i18n="p_alanga_short">Жумшак даам, палоого эң ылайык сорт.</p><div class="product-meta"><span>1 / 5 / 10 / 25 кг</span></div><span class="card-link" data-i18n="p_more">Толугураак &rarr;</span></div>
+        </a>
+        <a class="product-card" href="product.html?id=devzira">
+          <div class="product-media"><img src="assets/img/rice-devzira.jpg" alt="Devzira rice" loading="lazy"><span class="product-tag">Тандоо</span></div>
+          <div class="product-body"><h3 data-i18n="p_devzira_name">Девзира күрүчү</h3><p data-i18n="p_devzira_short">Классикалык палоо үчүн мыкты тандоо.</p><div class="product-meta"><span>1 / 5 / 10 / 25 кг</span></div><span class="card-link" data-i18n="p_more">Толугураак &rarr;</span></div>
+        </a>
+        <a class="product-card" href="product.html?id=kora_kulak">
+          <div class="product-media"><img src="assets/img/rice-korakulak.jpg" alt="Kora-Kulak rice" loading="lazy"><span class="product-tag">Элдик</span></div>
+          <div class="product-body"><h3 data-i18n="p_korakulak_name">Кора-Кулак күрүчү</h3><p data-i18n="p_korakulak_short">Даамы чың, палоого өзгөчө ылайык.</p><div class="product-meta"><span>1 / 5 / 10 / 25 кг</span></div><span class="card-link" data-i18n="p_more">Толугураак &rarr;</span></div>
+        </a>
+        <a class="product-card" href="product.html?id=batken">
+          <div class="product-media"><img src="assets/img/rice-batken.jpg" alt="Batken rice" loading="lazy"><span class="product-tag">Күнүмдүк</span></div>
+          <div class="product-body"><h3 data-i18n="p_batken_name">Баткен күрүчү</h3><p data-i18n="p_batken_short">Жумшак бышкан, ар кандай тамакка ылайык.</p><div class="product-meta"><span>1 / 5 / 10 / 25 кг</span></div><span class="card-link" data-i18n="p_more">Толугураак &rarr;</span></div>
+        </a>
+        <a class="product-card" href="product.html?id=chungara">
+          <div class="product-media"><img src="assets/img/rice-chungara.jpg" alt="Chungara rice" loading="lazy"><span class="product-tag">Тегерек дан</span></div>
+          <div class="product-body"><h3 data-i18n="p_chungara_name">Чунгара күрүчү</h3><p data-i18n="p_chungara_short">Жумшак текстура, ботко жана кашага ылайык.</p><div class="product-meta"><span>1 / 5 / 10 / 25 кг</span></div><span class="card-link" data-i18n="p_more">Толугураак &rarr;</span></div>
+        </a>
+        <a class="product-card" href="product.html?id=dastarkhan">
+          <div class="product-media"><img src="assets/img/rice-dastarkhan.jpg" alt="Dastarkhan rice" loading="lazy"><span class="product-tag">Үй-бүлөгө</span></div>
+          <div class="product-body"><h3 data-i18n="p_dastarkhan_name">Дастархан күрүчү</h3><p data-i18n="p_dastarkhan_short">Күнүмдүк дасторкон үчүн практикалык сорт.</p><div class="product-meta"><span>1 / 5 / 10 / 25 кг</span></div><span class="card-link" data-i18n="p_more">Толугураак &rarr;</span></div>
+        </a>
+        <a class="product-card" href="product.html?id=premium">
+          <div class="product-media"><img src="assets/img/rice-premium.jpg" alt="Premium OZGOCHO rice" loading="lazy"><span class="product-tag">Premium</span></div>
+          <div class="product-body"><h3 data-i18n="p_premium_name">Премиум Өзгөн</h3><p data-i18n="p_premium_short">Тандалган аппак дан, атайын дасторкон үчүн.</p><div class="product-meta"><span>1 / 5 / 10 кг</span></div><span class="card-link" data-i18n="p_more">Толугураак &rarr;</span></div>
+        </a>
+      </div>
+
+      <div class="info-banner">
+        <div class="info-banner-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+        </div>
+        <div>
+          <strong data-i18n="prod_note_title">Дүң сатып алуу жана дилерлер үчүн</strong>
+          <p data-i18n="prod_note_text">Ар бир сорт боюнча дүң баа жана жеткирүү шарттарын билүү үчүн биз менен байланышыңыз.</p>
+        </div>
+        <a class="btn btn-outline" href="index.html#dealer" data-i18n="hero_btn_dealer">Дилер болуу</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand"><div class="brand-mark">OZGOCHO</div><p data-i18n="footer_text">Өзгөндүн premium күрүчү. Таза даам, ишенимдүү сапат.</p></div>
+      <div class="footer-col"><h4 data-i18n="footer_nav">Барактар</h4><ul><li><a href="about.html" data-i18n="nav_about">Биз жөнүндө</a></li><li><a href="products.html" data-i18n="nav_products">Продукция</a></li><li><a href="videos.html" data-i18n="nav_videos">Видеолор</a></li><li><a href="admin.html" data-i18n="nav_admin">Админ</a></li></ul></div>
+      <div class="footer-col"><h4 data-i18n="footer_contact">Байланыш</h4><ul><li>+996 555 000 000</li><li>info@ozgocho.kg</li><li data-i18n="contact_address_val">Өзгөн шаары, Ош облусу, Кыргызстан</li></ul></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> OZGOCHO. <span data-i18n="footer_rights">Бардык укуктар корголгон.</span></span></div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

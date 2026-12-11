@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Башкаруу — OZGOCHO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="admin-body">
+  <div class="admin-shell">
+
+    <aside class="admin-sidebar" id="adminSidebar">
+      <div class="admin-sidebar-brand">
+        <span class="brand-mark">OZGOCHO</span>
+        <span class="brand-sub">Admin Panel</span>
+      </div>
+      <nav class="admin-side-nav">
+        <a class="admin-side-link active" href="#" data-section="dashboard">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          <span data-i18n="a_nav_dashboard">Башкаруу</span>
+        </a>
+        <a class="admin-side-link" href="#" data-section="products">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span data-i18n="a_nav_products">Продукция</span>
+        </a>
+        <a class="admin-side-link" href="#" data-section="orders">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3h6a1 1 0 0 1 1 1v1H8V4a1 1 0 0 1 1-1z"/><path d="M16 5h2a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2"/><path d="M9 12h6M9 16h6"/></svg>
+          <span data-i18n="a_nav_orders">Буйрутмалар</span>
+        </a>
+        <a class="admin-side-link" href="#" data-section="customers">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span data-i18n="a_nav_customers">Кардарлар & Дилерлер</span>
+        </a>
+        <a class="admin-side-link" href="#" data-section="reports">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18"/><path d="m7 14 3-3 3 3 5-6"/></svg>
+          <span data-i18n="a_nav_reports">Отчёттёр</span>
+        </a>
+        <a class="admin-side-link" href="#" data-section="settings">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          <span data-i18n="a_nav_settings">Жөндөөлөр</span>
+        </a>
+        <a class="admin-side-link admin-side-link-exit" href="index.html">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 18l-6-6 6-6"/></svg>
+          <span data-i18n="a_nav_site">Сайтка кайтуу</span>
+        </a>
+      </nav>
+      <div class="admin-sidebar-foot">
+        <p class="small">OZGOCHO Rice</p>
+        <p class="small muted">© <span id="year"></span></p>
+      </div>
+    </aside>
+
+    <div class="admin-workspace">
+      <header class="admin-topbar">
+        <div class="admin-topbar-left">
+          <button class="admin-menu-btn" type="button" id="adminMenuBtn" aria-label="Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          </button>
+          <div>
+            <p class="eyebrow">OZGOCHO / ADMIN</p>
+            <h1 id="adminPageTitle">Башкаруу</h1>
+            <p class="muted small" id="adminPageSub">Күнүмдүк заказдар жана сатуу</p>
+          </div>
+        </div>
+        <div class="admin-topbar-actions">
+          <div class="admin-date-pill" id="adminDatePill"></div>
+          <div class="lang-switch">
+            <button class="lang-btn active" data-lang="ky">KG</button>
+            <button class="lang-btn" data-lang="ru">RU</button>
+            <button class="lang-btn" data-lang="en">EN</button>
+          </div>
+          <button class="theme-toggle" id="themeToggleBtn" type="button" aria-pressed="false">
+            <span class="theme-label">Караңгы режим</span>
+          </button>
+          <span class="admin-user-badge"><span class="admin-user-dot"></span><span data-i18n="a_badge">Админ</span></span>
+          <a class="btn btn-gold" href="index.html" data-i18n="a_logout">Чыгуу</a>
+        </div>
+      </header>
+
+      <main class="admin-main">
+        <div class="container admin-container">
+          <div id="adminPanel">
+
+            <!-- DASHBOARD -->
+            <section id="sec-dashboard" class="admin-section">
+              <div class="stats-grid">
+                <div class="stat-card stat-green">
+                  <div class="stat-card-label" data-i18n="a_stat_sales">Жалпы сатуу</div>
+                  <div class="stat-card-value" id="statSales">0</div>
+                  <div class="stat-card-note" id="statSalesKg">0 кг</div>
+                </div>
+                <div class="stat-card stat-blue">
+                  <div class="stat-card-label" data-i18n="a_stat_orders">Жалпы буйрутмалар</div>
+                  <div class="stat-card-value" id="statOrdersCount">0</div>
+                  <div class="stat-card-note" id="statOrdersDays">0 заказ</div>
+                </div>
+                <div class="stat-card stat-amber">
+                  <div class="stat-card-label" data-i18n="a_stat_products">Товар түрлөрү</div>
+                  <div class="stat-card-value" id="statProductTypes">0</div>
+                  <div class="stat-card-note" id="statProductKg">0 кг</div>
+                </div>
+                <div class="stat-card stat-purple">
+                  <div class="stat-card-label" data-i18n="a_stat_customers">Кардарлар</div>
+                  <div class="stat-card-value" id="statCustomersCount">0</div>
+                  <div class="stat-card-note" id="statDealerApps">0 Дилердик арыздар</div>
+                </div>
+              </div>
+
+              <div class="admin-grid-2">
+                <div class="panel-card">
+                  <div class="panel-card-head">
+                    <div>
+                      <h2 data-i18n="a_recent">Акыркы буйрутмалар</h2>
+                      <p class="muted small" data-i18n="a_recent_sub">Ким, кайсы товарга, кайда заказ бергени</p>
+                    </div>
+                    <button class="btn btn-primary btn-mini" id="addOrderBtn" type="button">+ <span data-i18n="a_new_order">Жаңы буйрутма</span></button>
+                  </div>
+                  <div class="table-wrap">
+                    <table class="admin-table">
+                      <thead>
+                        <tr>
+                          <th data-i18n="a_col_id">ID</th>
+                          <th data-i18n="a_col_customer">Кардар</th>
+                          <th data-i18n="a_col_city">Шаар/Дарек</th>
+                          <th data-i18n="a_col_product">Товар</th>
+                          <th data-i18n="a_col_weight">Салмагы</th>
+                          <th data-i18n="a_col_amount">Сумма</th>
+                          <th data-i18n="a_col_date">Күнү</th>
+                          <th data-i18n="a_col_status">Абалы</th>
+                        </tr>
+                      </thead>
+                      <tbody id="ordersTable"></tbody>
+                    </table>
+                  </div>
+                </div>
+
+                <div class="panel-card">
+                  <div class="panel-card-head">
+                    <div>
+                      <h2 data-i18n="a_activity">Акыркы аракеттер</h2>
+                      <p class="muted small" data-i18n="a_activity_sub">Панелдеги соңку иш-аракеттер</p>
+                    </div>
+                  </div>
+                  <div class="activity-list" id="activityList"></div>
+                </div>
+              </div>
+            </section>
+
+            <!-- PRODUCTS -->
+            <section id="sec-products" class="admin-section" style="display:none">
+              <div class="panel-card">
+                <div class="panel-card-head">
+                  <div>
+                    <h2 data-i18n="a_nav_products">Продукция</h2>
+                    <p class="muted small" data-i18n="a_products_sub">OZGOCHO гуруч түрлөрү</p>
+                  </div>
+                </div>
+                <div class="table-wrap">
+                  <table class="admin-table">
+                    <thead>
+                      <tr>
+                        <th data-i18n="a_col_id">ID</th>
+                        <th data-i18n="a_col_product">Товар</th>
+                        <th data-i18n="a_col_price">Сом/Кг</th>
+                        <th data-i18n="a_col_cert">Сертификат</th>
+                        <th></th>
+                      </tr>
+                    </thead>
+                    <tbody id="productsTable"></tbody>
+                  </table>
+                </div>
+              </div>
+            </section>
+
+            <!-- ORDERS -->
+            <section id="sec-orders" class="admin-section" style="display:none">
+              <div class="panel-card">
+                <div class="panel-card-head">
+                  <div>
+                    <h2 data-i18n="a_nav_orders">Буйрутмалар</h2>
+                    <p class="muted small" data-i18n="a_orders_sub">Бардык буйрутмалар</p>
+                  </div>
+                  <div class="admin-search">
+                    <input type="search" id="orderSearch" placeholder="Кардар же шаар боюнча издөө..">
+                  </div>
+                </div>
+                <div class="table-wrap">
+                  <table class="admin-table">
+                    <thead>
+                      <tr>
+                        <th data-i18n="a_col_id">ID</th>
+                        <th data-i18n="a_col_customer">Кардар</th>
+                        <th data-i18n="a_col_city">Шаар/Дарек</th>
+                        <th data-i18n="a_col_product">Товар</th>
+                        <th data-i18n="a_col_weight">Салмагы</th>
+                        <th data-i18n="a_col_amount">Сумма</th>
+                        <th data-i18n="a_col_date">Күнү</th>
+                        <th data-i18n="a_col_status">Абалы</th>
+                      </tr>
+                    </thead>
+                    <tbody id="ordersTableFull"></tbody>
+                  </table>
+                </div>
+              </div>
+            </section>
+
+            <!-- CUSTOMERS & DEALERS -->
+            <section id="sec-customers" class="admin-section" style="display:none">
+              <div class="panel-card">
+                <div class="panel-card-head">
+                  <div>
+                    <h2 data-i18n="a_nav_customers">Кардарлар & Дилерлер</h2>
+                    <p class="muted small" data-i18n="a_customers_sub">Дилердик арыздар</p>
+                  </div>
+                  <span class="pill" id="statDealerCount">0</span>
+                </div>
+                <div class="table-wrap">
+                  <table class="admin-table">
+                    <thead>
+                      <tr>
+                        <th data-i18n="a_col_id">ID</th>
+                        <th data-i18n="a_col_name">Аты-Жөнүңүз</th>
+                        <th data-i18n="a_col_phone">Телефон/WhatsApp</th>
+                        <th data-i18n="a_col_city">Шаар/Өлкө</th>
+                        <th data-i18n="a_col_volume">Айлык болжолдуу көлөм (кг)</th>
+                        <th data-i18n="a_col_notes">Кошумча маалымат</th>
+                        <th data-i18n="a_col_date">Күнү</th>
+                      </tr>
+                    </thead>
+                    <tbody id="dealersTable"></tbody>
+                  </table>
+                </div>
+              </div>
+            </section>
+
+            <!-- REPORTS -->
+            <section id="sec-reports" class="admin-section" style="display:none">
+              <div class="admin-grid-2">
+                <div class="panel-card">
+                  <div class="panel-card-head">
+                    <div>
+                      <h2 data-i18n="a_report_daily">Күнүнө канча заказ түштү</h2>
+                      <p class="muted small" data-i18n="a_report_daily_sub">Акыркы күндөр</p>
+                    </div>
+                  </div>
+                  <div class="report-list" id="reportsDaily"></div>
+                </div>
+                <div class="panel-card">
+                  <div class="panel-card-head">
+                    <div>
+                      <h2 data-i18n="a_report_cities">Кайсы шаарларга заказ түштү</h2>
+                      <p class="muted small" data-i18n="a_report_cities_sub">Шаарлар боюнча</p>
+                    </div>
+                  </div>
+                  <div class="report-list" id="reportsCities"></div>
+                </div>
+              </div>
+            </section>
+
+            <!-- SETTINGS -->
+            <section id="sec-settings" class="admin-section" style="display:none">
+              <div class="admin-grid-2">
+                <div class="panel-card">
+                  <div class="panel-card-head">
+                    <div>
+                      <h2 data-i18n="a_settings_title">Жөндөөлөр</h2>
+                      <p class="muted small" data-i18n="a_settings_sub">Байланыш маалыматтары жана панелди өзгөртүү</p>
+                    </div>
+                  </div>
+                  <div class="settings-block">
+                    <h3 data-i18n="a_contact">Байланыш маалыматы</h3>
+                    <p>Өзгөн шаары, Манас көчөсү 42, Ош облусу, Кыргызстан</p>
+                    <p>+996 555 880 777 · info@ozgocho-ozgon.kg</p>
+                  </div>
+                </div>
+                <div class="panel-card">
+                  <div class="panel-card-head">
+                    <div><h2 data-i18n="a_settings_title">Жөндөөлөр</h2></div>
+                  </div>
+                  <div class="settings-block">
+                    <button class="theme-toggle btn btn-outline" id="settingsThemeBtn" type="button"><span class="theme-label">Караңгы режим</span></button>
+                    <a class="btn btn-gold" href="index.html" data-i18n="a_back_site">Сайтка кайтуу</a>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,460 @@
+﻿<!DOCTYPE html>
+<html lang="ky">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OZGOCHO — Өзгөн күрүчү</title>
+  <meta name="description" content="OZGOCHO — Өзгөндүн premium күрүчү. Таза, жыпар жыттуу, Кыргызстандан.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">OZGOCHO</span>
+        <span class="brand-sub" data-i18n="brand_sub">Өзгөн күрүчү</span>
+      </a>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav">
+        <a href="index.html" data-i18n="nav_home" class="active">Башкы</a>
+        <a href="about.html" data-i18n="nav_about">Биз жөнүндө</a>
+        <a href="products.html" data-i18n="nav_products">Продукция</a>
+        <a href="videos.html" data-i18n="nav_videos">Видеолор</a>
+        <a href="index.html#gallery" data-i18n="nav_gallery">Галерея</a>
+        <a href="index.html#contact" data-i18n="nav_contact">Байланыш</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" aria-label="Language switcher">
+          <button class="lang-btn active" data-lang="ky">KG</button>
+          <button class="lang-btn" data-lang="ru">RU</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a class="admin-link" href="admin.html" title="Admin">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21a8 8 0 0 0-16 0"/><circle cx="12" cy="7" r="4"/></svg>
+          <span data-i18n="nav_admin">Админ</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-bg" role="img" aria-label="Uzgen"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="eyebrow" data-i18n="hero_eyebrow">ӨЗГӨНДӨН • ТАЗА • ПРЕМИУМ</p>
+      <h1 data-i18n="hero_title">Өзгөндүн күнүнө бышкан<br><span class="accent">намыскан күрүчү</span></h1>
+      <p class="hero-lead" data-i18n="hero_lead">OZGOCHO — Өзгөндүн бай жеринде өскөн, табигый тазалыкта жетилген күрүчтү сиздин дасторконуңузга жеткирет. Ар бир дан — салттын жана сапаттын даамы.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="products.html" data-i18n="hero_btn_products">Продукцияны көрүү</a>
+        <a class="btn btn-ghost" href="#dealer" data-i18n="hero_btn_dealer">Дилер болуу</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">100%</span><span class="stat-label" data-i18n="stat_natural">Табигый</span></div>
+        <div class="stat"><span class="stat-num">8</span><span class="stat-label" data-i18n="stat_sorts">Сорт</span></div>
+        <div class="stat"><span class="stat-num">10+</span><span class="stat-label" data-i18n="stat_regions">Аймак</span></div>
+      </div>
+    </div>
+    <a class="scroll-hint" href="#about-preview" aria-label="Scroll down">
+      <span></span>
+    </a>
+  </section>
+
+  <section class="section about-preview" id="about-preview">
+    <div class="container split">
+      <div class="split-media">
+        <div class="image-frame">
+          <img src="assets/img/rice-d.jpg" alt="OZGOCHO guruch" loading="lazy">
+          <div class="frame-badge">
+            <span data-i18n="badge_since">Өзгөндөн</span>
+            <strong>UZGEN</strong>
+          </div>
+        </div>
+      </div>
+      <div class="split-content">
+        <p class="eyebrow" data-i18n="about_eyebrow">БРЕНД ЖӨНҮНДӨ</p>
+        <h2 data-i18n="about_title">Тарыхы бар даам, <span class="accent">ишеничтүү сапат</span></h2>
+        <p data-i18n="about_p1">OZGOCHO — Өзгөн аймагынан чыккан күрүч бренди. Биз Өзгөндүн уникалдуу климаты жана сугат суу системасында өскөн күрүчтү тандап, ар бир үй-бүлөгө таза, жыпар жыттуу продукт жеткирүүнү максат кылабыз.</p>
+        <p data-i18n="about_p2">Өзгөн күрүчү кылымдар бою өзүнүн даамы жана бышыкча сапаты менен белгилүү. Биз ушул салтты сактап, заманбап сапат стандарттарын айкалыштырабыз.</p>
+        <div class="feature-list">
+          <div class="feature-item"><span class="feature-icon">&#10003;</span><span data-i18n="feat_1">Химикатсыз, табигый өстүрүү</span></div>
+          <div class="feature-item"><span class="feature-icon">&#10003;</span><span data-i18n="feat_2">Кол менен тандоо жана тазалоо</span></div>
+          <div class="feature-item"><span class="feature-icon">&#10003;</span><span data-i18n="feat_3">Лабораториялык сапат текшерүүсү</span></div>
+        </div>
+        <a class="text-link" href="about.html" data-i18n="about_more">Толугураак окуу &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section values" id="values">
+    <div class="container">
+      <div class="section-head center">
+        <p class="eyebrow" data-i18n="values_eyebrow">БИЗДИН БААЛУУЛУКТАР</p>
+        <h2 data-i18n="values_title">Биз эмнеге ишенебиз</h2>
+        <p class="section-lead" data-i18n="values_lead">Сапат, тазалык жана салт — OZGOCHO брендинин негизи.</p>
+      </div>
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="value-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2C7 7 4 11 4 14.5a8 8 0 0 0 16 0C20 11 17 7 12 2Z"/><path d="M9 15c0 1.7 1.3 3 3 3"/></svg>
+          </div>
+          <h3 data-i18n="val1_title">Табигый тазалык</h3>
+          <p data-i18n="val1_text">Өзгөндүн таза суусу жана күн нурунда өскөн күрүч. Артык химиясыз, жаратылышка жакын.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 9l1-4h16l1 4"/><path d="M3 9v10h18V9"/><path d="M9 22V12h6v10"/></svg>
+          </div>
+          <h3 data-i18n="val2_title">Салтты урматтоо</h3>
+          <p data-i18n="val2_text">Өзгөн күрүчүнүн кылымдык тарыхын сактап, аны жаңы муунга жеткирүү — биздин милдет.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 12l2 2 4-5"/><circle cx="12" cy="12" r="9"/></svg>
+          </div>
+          <h3 data-i18n="val3_title">Сапат кепилдиги</h3>
+          <p data-i18n="val3_text">Ар бир партия лабораториялык текшерүүдөн өтөт. Биз ишеничтүү продуктубуз менен сыймыктанабыз.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3 data-i18n="val4_title">Коомчулук</h3>
+          <p data-i18n="val4_text">Жергиликтүү фермерлерди колдоп, Өзгөн аймагынын өнүгүүсүнө салым кошобуз.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section products-preview" id="products-preview">
+    <div class="container">
+      <div class="section-head row">
+        <div>
+          <p class="eyebrow" data-i18n="prod_eyebrow">ПРОДУКЦИЯ</p>
+          <h2 data-i18n="prod_title">Биздин күрүч сорттору</h2>
+        </div>
+        <a class="text-link" href="products.html" data-i18n="prod_all">Баарын көрүү &rarr;</a>
+      </div>
+      <div class="products-grid">
+        <a class="product-card" href="product.html?id=lazer">
+          <div class="product-media">
+            <img src="assets/img/rice-lazer.jpg" alt="Lazer rice" loading="lazy">
+            <span class="product-tag">Premium</span>
+          </div>
+          <div class="product-body">
+            <h3 data-i18n="p_lazer_name">Лазер күрүчү</h3>
+            <p data-i18n="p_lazer_short">Узун дан, аппак түс, бышканда бышатпайт.</p>
+            <span class="card-link" data-i18n="p_more">Толугураак &rarr;</span>
+          </div>
+        </a>
+        <a class="product-card" href="product.html?id=alanga">
+          <div class="product-media">
+            <img src="assets/img/rice-alanga.jpg" alt="Alanga rice" loading="lazy">
+            <span class="product-tag">Популярдуу</span>
+          </div>
+          <div class="product-body">
+            <h3 data-i18n="p_alanga_name">Аланга күрүчү</h3>
+            <p data-i18n="p_alanga_short">Жумшак даам, палоого эң ылайык сорт.</p>
+            <span class="card-link" data-i18n="p_more">Толугураак &rarr;</span>
+          </div>
+        </a>
+        <a class="product-card" href="product.html?id=devzira">
+          <div class="product-media">
+            <img src="assets/img/rice-devzira.jpg" alt="Devzira rice" loading="lazy">
+            <span class="product-tag">Тандоо</span>
+          </div>
+          <div class="product-body">
+            <h3 data-i18n="p_devzira_name">Девзира күрүчү</h3>
+            <p data-i18n="p_devzira_short">Классикалык палоо үчүн мыкты тандоо.</p>
+            <span class="card-link" data-i18n="p_more">Толугураак &rarr;</span>
+          </div>
+        </a>
+        <a class="product-card" href="product.html?id=kora_kulak">
+          <div class="product-media">
+            <img src="assets/img/rice-korakulak.jpg" alt="Kora-Kulak rice" loading="lazy">
+            <span class="product-tag">Элдик</span>
+          </div>
+          <div class="product-body">
+            <h3 data-i18n="p_korakulak_name">Кора-Кулак күрүчү</h3>
+            <p data-i18n="p_korakulak_short">Даамы чың, палоого өзгөчө ылайык.</p>
+            <span class="card-link" data-i18n="p_more">Толугураак &rarr;</span>
+          </div>
+        </a>
+        <a class="product-card" href="product.html?id=batken">
+          <div class="product-media">
+            <img src="assets/img/rice-batken.jpg" alt="Batken rice" loading="lazy">
+            <span class="product-tag">Күнүмдүк</span>
+          </div>
+          <div class="product-body">
+            <h3 data-i18n="p_batken_name">Баткен күрүчү</h3>
+            <p data-i18n="p_batken_short">Жумшак бышкан, ар кандай тамакка ылайык.</p>
+            <span class="card-link" data-i18n="p_more">Толугураак &rarr;</span>
+          </div>
+        </a>
+        <a class="product-card" href="product.html?id=chungara">
+          <div class="product-media">
+            <img src="assets/img/rice-chungara.jpg" alt="Chungara rice" loading="lazy">
+            <span class="product-tag">Тегерек дан</span>
+          </div>
+          <div class="product-body">
+            <h3 data-i18n="p_chungara_name">Чунгара күрүчү</h3>
+            <p data-i18n="p_chungara_short">Жумшак текстура, ботко жана кашага ылайык.</p>
+            <span class="card-link" data-i18n="p_more">Толугураак &rarr;</span>
+          </div>
+        </a>
+        <a class="product-card" href="product.html?id=dastarkhan">
+          <div class="product-media">
+            <img src="assets/img/rice-dastarkhan.jpg" alt="Dastarkhan rice" loading="lazy">
+            <span class="product-tag">Үй-бүлөгө</span>
+          </div>
+          <div class="product-body">
+            <h3 data-i18n="p_dastarkhan_name">Дастархан күрүчү</h3>
+            <p data-i18n="p_dastarkhan_short">Күнүмдүк дасторкон үчүн практикалык сорт.</p>
+            <span class="card-link" data-i18n="p_more">Толугураак &rarr;</span>
+          </div>
+        </a>
+        <a class="product-card" href="product.html?id=premium">
+          <div class="product-media">
+            <img src="assets/img/rice-premium.jpg" alt="Premium OZGOCHO guruch" loading="lazy">
+            <span class="product-tag">Premium</span>
+          </div>
+          <div class="product-body">
+            <h3 data-i18n="p_premium_name">Премиум Өзгөн</h3>
+            <p data-i18n="p_premium_short">Тандалган аппак дан, атайын дасторкон үчүн.</p>
+            <span class="card-link" data-i18n="p_more">Толугураак &rarr;</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section process" id="process">
+    <div class="container">
+      <div class="section-head center">
+        <p class="eyebrow" data-i18n="proc_eyebrow">ЖАРАЯН</p>
+        <h2 data-i18n="proc_title">Талаадан дасторконго чейин</h2>
+        <p class="section-lead" data-i18n="proc_lead">Ар бир дандын сапатын кантип камсыз кылабыз.</p>
+      </div>
+      <div class="process-grid">
+        <div class="process-step">
+          <div class="step-num">01</div>
+          <h3 data-i18n="proc1_title">Өстүрүү</h3>
+          <p data-i18n="proc1_text">Өзгөндүн эгин талааларында табигый шартта өстүрүлөт.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-num">02</div>
+          <h3 data-i18n="proc2_title">Жыйноо</h3>
+          <p data-i18n="proc2_text">Толук бышкандан кийин кылдаттык менен жыйналат.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-num">03</div>
+          <h3 data-i18n="proc3_title">Лаборатория</h3>
+          <p data-i18n="proc3_text">Ар бир партия сапат жана тазалык боюнча текшерилет.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-num">04</div>
+          <h3 data-i18n="proc4_title">Таңгактоо</h3>
+          <p data-i18n="proc4_text">Даамы жана жаңыстыгы сакталып, коопсуз таңгакталат.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section origin" id="origin">
+    <div class="container split reverse">
+      <div class="split-media">
+        <div class="image-frame">
+          <img src="assets/img/rice-c.jpg" alt="OZGOCHO guruch" loading="lazy">
+          <div class="frame-note" data-i18n="origin_note">Өзгөн — тарыхы бай шаар</div>
+        </div>
+      </div>
+      <div class="split-content">
+        <p class="eyebrow" data-i18n="origin_eyebrow">ӨЗГӨН ЖӨНҮНДӨ</p>
+        <h2 data-i18n="origin_title">Миң жылдык тарых, <span class="accent">өзгөчө даам</span></h2>
+        <p data-i18n="origin_p1">Өзгөн — Кыргызстандын түштүгүндөгү эң байыркы шаарлардын бири. Бул жерде кылымдар бою күрүч өстүрүлүп, Өзгөн күрүчү бүткүл аймакка белгилүү болгон.</p>
+        <p data-i18n="origin_p2">Жергиликтүү климат, тоо суулары жана тукум кууп калган тажрыйба — Өзгөн күрүчүнүн өзгөчө даамынын сыры ушунда.</p>
+        <ul class="check-list">
+          <li data-i18n="origin_li1">Өзгөндүн күн нуру мол аймагы</li>
+          <li data-i18n="origin_li2">Таза тоо суусу менен сугаруу</li>
+          <li data-i18n="origin_li3">Кылымдардан калган күрүч өстүрүү салты</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <div class="section-head center">
+        <p class="eyebrow" data-i18n="gal_eyebrow">ГАЛЕРЕЯ</p>
+        <h2 data-i18n="gal_title">Өзгөн жана биздин продукт</h2>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-item g1">
+          <img src="assets/img/rice-a.jpg" alt="OZGOCHO guruch" loading="lazy">
+          <figcaption data-i18n="gal_cap1">OZGOCHO guruch</figcaption>
+        </figure>
+        <figure class="gallery-item g2">
+          <img src="assets/img/rice-b.jpg" alt="OZGOCHO guruch donlari" loading="lazy">
+          <figcaption data-i18n="gal_cap2">Тандалган күрүч</figcaption>
+        </figure>
+        <figure class="gallery-item g3">
+          <img src="assets/img/rice-alanga.jpg" alt="Rice closeup" loading="lazy">
+          <figcaption data-i18n="gal_cap3">Сапат ар бир данда</figcaption>
+        </figure>
+        <figure class="gallery-item g4">
+          <img src="assets/img/rice-devzira.jpg" alt="Rice bowl" loading="lazy">
+          <figcaption data-i18n="gal_cap4">Дасторконуңузга</figcaption>
+        </figure>
+      </div>
+      <p class="gallery-note" data-i18n="gal_note">* Галереяга өз сүрөттөрүңүздү кийин кошо аласыз (assets/img папкасына).</p>
+    </div>
+  </section>
+  <section class="section where-buy" id="where-buy">
+    <div class="container split where-buy-grid">
+      <div class="split-content">
+        <p class="eyebrow" data-i18n="buy_eyebrow">КАЙДА САТЫЛАТ</p>
+        <h2 data-i18n="buy_title">Сизге жакын дүкөндөр</h2>
+        <p data-i18n="buy_lead">OZGOCHO продукциясын төмөнкү шаарлардагы өнөктөш дүкөндөрдөн тапсаңыз болот. Тизмени админ панелден жаңыртса болот (демо).</p>
+        <div class="store-cards" id="storeList">
+          <div class="store-card"><div class="store-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></div><div><span class="store-city">Бишкек</span><span class="store-name">"Айнур" супермаркети</span><span class="store-addr">Чүй пр. 45</span></div></div>
+          <div class="store-card"><div class="store-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></div><div><span class="store-city">Ош</span><span class="store-name">"Globus" маркет</span><span class="store-addr">Ленин көч. 120</span></div></div>
+          <div class="store-card"><div class="store-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></div><div><span class="store-city">Жалал-Абад</span><span class="store-name">"Нур" базары</span><span class="store-addr">Токтогул көч. 12</span></div></div>
+          <div class="store-card"><div class="store-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></div><div><span class="store-city">Өзгөн</span><span class="store-name">"Өзгөн күрүч" дүкөнү</span><span class="store-addr">Борбордук базар</span></div></div>
+        </div>
+        <p class="muted small" data-i18n="buy_note">* Бул демо маалымат. Чыныгы дүкөндөрдү админ панелден кошуңуз.</p>
+      </div>
+      <div class="split-content">
+        <div class="export-card export-card-rich">
+          <p class="eyebrow" data-i18n="export_eyebrow">ЭКСПОРТ</p>
+          <h3 data-i18n="export_title">Биз кайсы өлкөлөргө жетебиз</h3>
+          <p data-i18n="export_text">Өзгөн күрүчүнүн даамын чек арадан тышкары да жеткирүүгө иштеп жатабыз.</p>
+          <div class="export-tags">
+            <span class="tag">Кыргызстан</span>
+            <span class="tag">Казакстан</span>
+            <span class="tag">Өзбекстан</span>
+            <span class="tag">Россия</span>
+            <span class="tag">ОАЭ (план)</span>
+          </div>
+          <div class="export-note">
+            <strong data-i18n="export_note_title">Экспорт боюнча байланыш:</strong>
+            <span>+996 555 000 000 · export@ozgocho.kg</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dealer" id="dealer">
+    <div class="container dealer-wrap">
+      <div class="dealer-info">
+        <p class="eyebrow" data-i18n="dealer_eyebrow">ӨНӨКТӨШТҮК</p>
+        <h2 data-i18n="dealer_title">Дилер болуңуз</h2>
+        <p data-i18n="dealer_text">OZGOCHO менен бирге өсүңүз. Биз дүң продукт, ийкемдүү шарттар жана маркетинг колдоосун сунуштайбыз.</p>
+        <ul class="check-list light">
+          <li data-i18n="dealer_li1">Туруктуу сапат жана камсыздоо</li>
+          <li data-i18n="dealer_li2">Жеке баа жана шарттар</li>
+          <li data-i18n="dealer_li3">Бренд материалдары менен колдоо</li>
+        </ul>
+      </div>
+      <div class="dealer-form-card">
+        <h3 data-i18n="dealer_form_title">Арыз калтыруу</h3>
+        <form id="dealerForm" class="form">
+          <label>
+            <span data-i18n="form_name">Атыңыз</span>
+            <input type="text" name="name" required placeholder="Атыңыз">
+          </label>
+          <label>
+            <span data-i18n="form_phone">Телефон</span>
+            <input type="tel" name="phone" required placeholder="+996 ...">
+          </label>
+          <label>
+            <span data-i18n="form_city">Шаар</span>
+            <input type="text" name="city" placeholder="Шаар">
+          </label>
+          <label>
+            <span data-i18n="form_msg">Билдирүү</span>
+            <textarea name="message" rows="3" placeholder="Кыскача маалымат"></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary btn-full" data-i18n="form_send">Жөнөтүү</button>
+          <p class="form-note" data-i18n="form_note">* Демо форма. Арз админ панелде сакталат.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="container contact-grid">
+      <div>
+        <p class="eyebrow" data-i18n="contact_eyebrow">БАЙЛАНЫШ</p>
+        <h2 data-i18n="contact_title">Биз менен байланышыңыз</h2>
+        <p data-i18n="contact_text">Суроолоруңуз болсо же заказ бергиңиз келсе — жазыңыз же чалыңыз.</p>
+        <div class="contact-cards">
+          <div class="contact-card">
+            <span class="contact-label" data-i18n="contact_phone">Телефон</span>
+            <strong>+996 555 000 000</strong>
+          </div>
+          <div class="contact-card">
+            <span class="contact-label" data-i18n="contact_address">Дарек</span>
+            <strong data-i18n="contact_address_val">Өзгөн шаары, Ош облусу, Кыргызстан</strong>
+          </div>
+          <div class="contact-card">
+            <span class="contact-label">Email</span>
+            <strong>info@ozgocho.kg</strong>
+          </div>
+        </div>
+        <div class="socials">
+          <a href="#" aria-label="Instagram" class="social">IG</a>
+          <a href="#" aria-label="WhatsApp" class="social">WA</a>
+          <a href="#" aria-label="Facebook" class="social">FB</a>
+        </div>
+      </div>
+      <div class="map-card">
+        <div class="map-placeholder">
+          <div class="map-pin">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z"/><circle cx="12" cy="11" r="3"/></svg>
+          </div>
+          <p class="map-title">Özgön / Узген</p>
+          <p class="map-sub" data-i18n="map_sub">Кыргызстан, Ош облусу</p>
+          <a class="text-link light" href="https://www.google.com/maps/search/?api=1&query=Uzgen+Kyrgyzstan" target="_blank" rel="noopener" data-i18n="map_open">Картадан ачуу &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-mark">OZGOCHO</div>
+        <p data-i18n="footer_text">Өзгөндүн premium күрүчү. Таза даам, ишенимдүү сапат.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_nav">Барактар</h4>
+        <ul>
+          <li><a href="about.html" data-i18n="nav_about">Биз жөнүндө</a></li>
+          <li><a href="products.html" data-i18n="nav_products">Продукция</a></li>
+          <li><a href="videos.html" data-i18n="nav_videos">Видеолор</a></li>
+          <li><a href="admin.html" data-i18n="nav_admin">Админ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_contact">Байланыш</h4>
+        <ul>
+          <li>+996 555 000 000</li>
+          <li>info@ozgocho.kg</li>
+          <li data-i18n="contact_address_val">Өзгөн шаары, Ош облусу, Кыргызстан</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> OZGOCHO. <span data-i18n="footer_rights">Бардык укуктар корголгон.</span></span>
+      <span class="muted" data-i18n="footer_demo">Демо сайт — маалыматтарды өзүңүз толтура аласыз.</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

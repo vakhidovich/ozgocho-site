@@ -1,0 +1,136 @@
+﻿<!DOCTYPE html>
+<html lang="ky">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Продукт — OZGOCHO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-mark">OZGOCHO</span><span class="brand-sub" data-i18n="brand_sub">Өзгөн күрүчү</span></a>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav">
+        <a href="index.html" data-i18n="nav_home">Башкы</a>
+        <a href="about.html" data-i18n="nav_about">Биз жөнүндө</a>
+        <a href="products.html" data-i18n="nav_products" class="active">Продукция</a>
+        <a href="videos.html" data-i18n="nav_videos">Видеолор</a>
+        <a href="index.html#gallery" data-i18n="nav_gallery">Галерея</a>
+        <a href="index.html#contact" data-i18n="nav_contact">Байланыш</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch">
+          <button class="lang-btn active" data-lang="ky">KG</button>
+          <button class="lang-btn" data-lang="ru">RU</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a class="admin-link" href="admin.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21a8 8 0 0 0-16 0"/><circle cx="12" cy="7" r="4"/></svg><span data-i18n="nav_admin">Админ</span></a>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero small" id="productHero">
+    <div class="page-hero-bg" id="productHeroBg" style="background-image:url('assets/img/rice-devzira.jpg');"></div>
+    <div class="hero-overlay"></div>
+    <div class="container page-hero-content">
+      <p class="eyebrow"><a class="crumb" href="products.html" data-i18n="nav_products">Продукция</a> <span class="crumb-sep">/</span> <span id="crumbName">...</span></p>
+      <h1 id="productTitle">...</h1>
+      <p id="productLead">...</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container product-detail">
+      <div class="product-detail-media">
+        <div class="image-frame">
+          <img id="productImage" src="" alt="Rice product">
+        </div>
+      </div>
+      <div class="product-detail-content">
+        <p class="eyebrow" data-i18n="pd_about">ПРОДУКТ ЖӨНҮНДӨ</p>
+        <h2 id="productName"></h2>
+        <p id="productDesc" class="lead-text"></p>
+
+        <div class="specs">
+          <div class="spec"><span class="spec-label" data-i18n="pd_origin">Келип чыгышы</span><strong id="specOrigin"></strong></div>
+          <div class="spec"><span class="spec-label" data-i18n="pd_type">Сорту</span><strong id="specType"></strong></div>
+          <div class="spec"><span class="spec-label" data-i18n="pd_pack">Таңгактоо</span><strong id="specPack"></strong></div>
+          <div class="spec"><span class="spec-label" data-i18n="pd_shelf">Сактоо мөөнөтү</span><strong id="specShelf"></strong></div>
+        </div>
+
+        <div class="detail-block">
+          <h3 data-i18n="pd_how_title">Кантип өстүрүлөт жана иштетилет</h3>
+          <p id="productHow"></p>
+        </div>
+
+        <div class="detail-block">
+          <h3 data-i18n="pd_lab_title">Лабораториялык текшерүү</h3>
+          <ul class="check-list" id="labList"></ul>
+        </div>
+
+        <div class="detail-block">
+          <h3 data-i18n="pd_cook_title">Эмнеден даярдоого ылайык</h3>
+          <div class="use-tags" id="useTags"></div>
+        </div>
+
+        <a class="btn btn-primary" href="index.html#contact" data-i18n="pd_order">Заказ берүү</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section soft">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="pd_recipe_eyebrow">РЕЦЕПТ</p>
+        <h2 data-i18n="pd_recipe_title">Бул күрүчтөн палоо кантип бышырат</h2>
+        <p class="section-lead" id="recipeIntro"></p>
+      </div>
+      <div class="recipe-layout">
+        <div class="recipe-card">
+          <h3 data-i18n="pd_ing_title">Ингредиенттер</h3>
+          <ul class="ingredients" id="ingredientsList"></ul>
+          <h3 class="mt" data-i18n="pd_steps_title">Даярдоо кадамдары</h3>
+          <ol class="steps" id="stepsList"></ol>
+        </div>
+        <div class="recipe-video">
+          <div class="video-frame">
+            <iframe id="recipeVideo" src="" title="Plov recipe video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <p class="video-caption" data-i18n="pd_video_note">* Демосу видео. Өзүңүздүн видеону кийинки коюп алсаңыз болот.</p>
+          <div class="video-alt">
+            <span data-i18n="pd_alt_video">Дагы бир видео:</span>
+            <a id="altVideoLink" href="#" target="_blank" rel="noopener">YouTube</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head row">
+        <div>
+          <p class="eyebrow" data-i18n="pd_more_products">БАШКА ПРОДУКТТАР</p>
+          <h2 data-i18n="pd_more_title">Дагы көрүңүз</h2>
+        </div>
+        <a class="text-link" href="products.html" data-i18n="prod_all">Баарын көрүү &rarr;</a>
+      </div>
+      <div class="products-grid small-grid" id="moreProducts"></div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand"><div class="brand-mark">OZGOCHO</div><p data-i18n="footer_text">Өзгөндүн premium күрүчү. Таза даам, ишенимдүү сапат.</p></div>
+      <div class="footer-col"><h4 data-i18n="footer_nav">Барактар</h4><ul><li><a href="about.html" data-i18n="nav_about">Биз жөнүндө</a></li><li><a href="products.html" data-i18n="nav_products">Продукция</a></li><li><a href="videos.html" data-i18n="nav_videos">Видеолор</a></li><li><a href="admin.html" data-i18n="nav_admin">Админ</a></li></ul></div>
+      <div class="footer-col"><h4 data-i18n="footer_contact">Байланыш</h4><ul><li>+996 555 000 000</li><li>info@ozgocho.kg</li><li data-i18n="contact_address_val">Өзгөн шаары, Ош облусу, Кыргызстан</li></ul></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> OZGOCHO. <span data-i18n="footer_rights">Бардык укуктар корголгон.</span></span></div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
