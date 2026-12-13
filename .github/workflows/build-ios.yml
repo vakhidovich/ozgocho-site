@@ -33,10 +33,20 @@ jobs:
       - name: Build app (unsigned, for AltStore/SideStore signing)
         working-directory: barbershop-mobile
         run: |
-          xcodebuild -project ios/App/App.xcodeproj -target App -configuration Release -sdk iphoneos -derivedDataPath "$RUNNER_TEMP/build" CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
-          ls "$RUNNER_TEMP/build/Build/Products/Release-iphoneos/"
+          xcodebuild -list -project ios/App/App.xcodeproj
+          SCHEME=$(xcodebuild -list -project ios/App/App.xcodeproj 2>/dev/null | awk '/Schemes:/{flag=1;next} flag{gsub(/^[ \t]+/,""); if(NF) print; exit}')
+          echo "Discovered scheme: ${SCHEME:-none}"
+          if [ -n "$SCHEME" ]; then
+            xcodebuild -project ios/App/App.xcodeproj -scheme "$SCHEME" -configuration Release -sdk iphoneos -derivedDataPath "$RUNNER_TEMP/build" CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
+            APP_DIR="$RUNNER_TEMP/build/Build/Products/Release-iphoneos/App.app"
+          else
+            xcodebuild -project ios/App/App.xcodeproj -target App -configuration Release -sdk iphoneos CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
+            APP_DIR=$(find ~/Library/Developer/Xcode/DerivedData -name App.app -path "*Release-iphoneos*" | head -1)
+          fi
+          echo "App path: $APP_DIR"
+          ls "$APP_DIR"
           mkdir -p Payload
-          cp -R "$RUNNER_TEMP/build/Build/Products/Release-iphoneos/App.app" Payload/
+          cp -R "$APP_DIR" Payload/
           zip -r UstaBarber.ipa Payload
 
       - uses: actions/upload-artifact@v4
