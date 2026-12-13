@@ -1,0 +1,54 @@
+name: Build iOS (unsigned IPA)
+
+on:
+  push:
+    branches: [ios-build]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: barbershop-mobile/package-lock.json
+
+      - name: Install JS dependencies
+        working-directory: barbershop-mobile
+        run: npm ci
+
+      - name: Sync web assets and iOS project
+        working-directory: barbershop-mobile
+        run: |
+          npm run sync-www
+          npx cap sync ios
+
+      - name: Build app (unsigned, for AltStore/SideStore signing)
+        working-directory: barbershop-mobile
+        run: |
+          xcodebuild -project ios/App/App.xcodeproj -target App -configuration Release -sdk iphoneos -derivedDataPath "$RUNNER_TEMP/build" CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
+          ls "$RUNNER_TEMP/build/Build/Products/Release-iphoneos/"
+          mkdir -p Payload
+          cp -R "$RUNNER_TEMP/build/Build/Products/Release-iphoneos/App.app" Payload/
+          zip -r UstaBarber.ipa Payload
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: UstaBarber-ipa
+          path: barbershop-mobile/UstaBarber.ipa
+
+      - name: Publish IPA as prerelease
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ios-build-1
+          name: USTA BARBER iOS (unsigned IPA)
+          prerelease: true
+          fail_on_unmatched_files: true
+          files: barbershop-mobile/UstaBarber.ipa

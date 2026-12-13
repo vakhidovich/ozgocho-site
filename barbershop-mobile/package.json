@@ -1,0 +1,33 @@
+{
+  "name": "usta-barber-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "USTA BARBER — sartaroshxonaga onlayn yozilish telefon ilovasi (Android + iPhone, Capacitor)",
+  "scripts": {
+    "sync-www": "node scripts/sync-www.js",
+    "preview": "node scripts/serve-www.js",
+    "sync": "npm run sync-www && npx cap sync",
+    "add-android": "npm run sync-www && npx cap add android && npx cap sync android",
+    "sync-ios": "npm run sync-www && npx cap sync ios",
+    "add-ios": "npm run sync-www && npx cap sync ios",
+    "open-android": "npx cap open android",
+    "open-ios": "npx cap open ios",
+    "run-android": "npm run sync-www && npx cap sync android && npx cap run android",
+    "run-ios": "npm run sync-www && npx cap sync ios && npx cap run ios"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/app": "^7.1.2",
+    "@capacitor/core": "^7.6.11",
+    "@capacitor/ios": "^7.6.11",
+    "@capacitor/splash-screen": "^7.0.5",
+    "@capacitor/status-bar": "^7.0.6"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^7.6.11"
+  }
+}

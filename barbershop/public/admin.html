@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin panel — USTA BARBER</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="js/theme-init.js?v=5"></script>
+  <link rel="stylesheet" href="css/admin.css?v=5">
+</head>
+<body>
+  <!-- Login -->
+  <div class="login-screen" id="loginScreen">
+    <form class="login-card" id="loginForm">
+      <div class="login-logo">UB</div>
+      <h1>Admin panel</h1>
+      <p>USTA BARBER boshqaruv tizimi</p>
+      <label class="login-field">
+        <span>Parol</span>
+        <input type="password" id="loginPassword" placeholder="Parolingizni kiriting" autocomplete="current-password" required>
+      </label>
+      <button type="submit" class="btn btn-primary" id="loginBtn">Kirish</button>
+      <a href="index.html" class="back-link">← Saytga qaytish</a>
+      <button type="button" class="mode-btn login-mode" id="loginThemeToggle">☀️ Oq rejim</button>
+      <div class="login-error" id="loginError" hidden></div>
+    </form>
+  </div>
+
+  <!-- Asosiy ilova -->
+  <div class="app-shell" id="appShell" hidden>
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <span class="side-logo">UB</span>
+        <div><strong>USTA BARBER</strong><span>Admin panel</span></div>
+      </div>
+      <nav class="side-nav" id="sideNav">
+        <button class="side-link active" data-view="dashboard">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+          Bosh sahifa
+        </button>
+        <button class="side-link" data-view="bookings">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
+          Bronlar <span class="nav-badge" id="navBadge">0</span>
+        </button>
+        <button class="side-link" data-view="services">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+          Xizmatlar
+        </button>
+        <button class="side-link" data-view="styles">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 3h14l-2 6H7L5 3zm2 6v4a5 5 0 0 0 10 0V9M12 15v6"/></svg>
+          Soch uslublari
+        </button>
+        <button class="side-link" data-view="barbers">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M17 11l4 4m0-4-4 4"/></svg>
+          Ustalar
+        </button>
+        <button class="side-link" data-view="settings">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-2.8 2.8-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21h-4v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1L4.2 17l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3v-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.9L4.2 7l2.8-2.8.1.1a1.7 1.7 0 0 0 1.9.3 1.7 1.7 0 0 0 1-1.5V3h4v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1L19.8 7l-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.5 1h.1v4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+          Sozlamalar
+        </button>
+      </nav>
+      <div class="sidebar-bottom">
+        <a href="index.html" class="side-link">← Saytga qaytish</a>
+        <button class="side-link logout" id="logoutBtn">Chiqish</button>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Menyu">☰</button>
+        <div>
+          <h1 id="viewTitle">Bosh sahifa</h1>
+          <p id="todayLabel"></p>
+        </div>
+        <div class="topbar-right">
+          <label class="admin-bw" title="Qora-oq ko'rinish">
+            <input type="checkbox" id="adminBw">
+            <span class="bw-track"></span>
+            Kulrang filtr
+          </label>
+          <button class="mode-btn" id="adminThemeToggle" aria-label="Mavzuni almashtirish" title="Qora/oq mavzu">
+            <span class="mode-icon" id="modeIcon">☀️</span>
+            <span class="mode-text" id="modeText">Oq rejim</span>
+          </button>
+          <span class="status-live"><i></i> Tizim ishlayapti</span>
+        </div>
+      </header>
+
+      <div class="content">
+        <!-- Dashboard -->
+        <section class="view active" id="view-dashboard">
+          <div class="stats-grid">
+            <div class="stat-card"><span>Jami bronlar</span><strong id="statTotal">0</strong><small>barcha vaqt uchun</small></div>
+            <div class="stat-card"><span>Kutilayotgan</span><strong id="statPending">0</strong><small>tasdiqlashni kutmoqda</small></div>
+            <div class="stat-card"><span>Tasdiqlangan</span><strong id="statConfirmed">0</strong><small>ish jarayonida</small></div>
+            <div class="stat-card"><span>Bugungi bronlar</span><strong id="statToday">0</strong><small id="statTodayDate"></small></div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head"><h2>Bugungi bronlar</h2><button class="btn btn-outline btn-sm" data-goto="bookings">Barchasini ko'rish →</button></div>
+            <div class="table-wrap">
+              <table><thead><tr><th>Vaqt</th><th>Mijoz</th><th>Xizmat</th><th>Usta</th><th>Holat</th></tr></thead>
+                <tbody id="todayTable"><tr><td colspan="5" class="empty">Yuklanmoqda...</td></tr></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- Bronlar -->
+        <section class="view" id="view-bookings">
+          <div class="panel">
+            <div class="panel-head">
+              <h2>Bronlar</h2>
+              <div class="filters">
+                <input type="search" id="bookingSearch" placeholder="Ism, telefon yoki kod bo'yicha izlash...">
+                <select id="bookingFilter">
+                  <option value="all">Barcha holatlar</option>
+                  <option value="pending">Kutilayotgan</option>
+                  <option value="confirmed">Tasdiqlangan</option>
+                  <option value="completed">Bajarilgan</option>
+                  <option value="cancelled">Bekor qilingan</option>
+                  <option value="today">Bugun</option>
+                  <option value="upcoming">Kelgusi</option>
+                </select>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table><thead><tr><th>Kod</th><th>Sana / vaqt</th><th>Mijoz</th><th>Xizmat</th><th>Usta</th><th>Narx</th><th>Holat</th><th></th></tr></thead>
+                <tbody id="bookingsTable"><tr><td colspan="8" class="empty">Yuklanmoqda...</td></tr></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- Xizmatlar -->
+        <section class="view" id="view-services">
+          <div class="two-col">
+            <div class="panel">
+              <div class="panel-head"><h2 id="serviceFormTitle">Yangi xizmat qo'shish</h2><button type="button" class="btn btn-outline btn-sm" id="serviceCancel" hidden>Bekor qilish</button></div>
+              <form class="crud-form" id="serviceForm">
+                <label class="f"><span>Nomi</span><input id="serviceName" required maxlength="80" placeholder="Masalan: Soch turmagi"></label>
+                <label class="f"><span>Tavsif</span><textarea id="serviceDesc" rows="2" maxlength="200" placeholder="Qisqa tavsif"></textarea></label>
+                <div class="f-row">
+                  <label class="f"><span>Davomiylik (daqiqa)</span><input type="number" id="serviceDuration" min="5" max="480" value="30" required></label>
+                  <label class="f"><span>Narx (so'm)</span><input type="number" id="servicePrice" min="0" step="1000" value="120000" required></label>
+                </div>
+                <button type="submit" class="btn btn-primary" id="serviceSubmit">Qo'shish</button>
+              </form>
+            </div>
+            <div class="panel">
+              <div class="panel-head"><h2>Xizmatlar ro'yxati</h2><span class="count-chip" id="serviceCount">0</span></div>
+              <div class="table-wrap">
+                <table><thead><tr><th>Nomi</th><th>Davomiylik</th><th>Narx</th><th></th></tr></thead>
+                  <tbody id="servicesTable"><tr><td colspan="4" class="empty">Yuklanmoqda...</td></tr></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Soch uslublari -->
+        <section class="view" id="view-styles">
+          <div class="two-col">
+            <div class="panel">
+              <div class="panel-head"><h2 id="styleFormTitle">Yangi uslub qo'shish</h2><button type="button" class="btn btn-outline btn-sm" id="styleCancel" hidden>Bekor qilish</button></div>
+              <form class="crud-form" id="styleForm">
+                <label class="f"><span>Nomi</span><input id="styleName" required maxlength="80" placeholder="Masalan: Fade"></label>
+                <label class="f"><span>Qanday ko'rinishi</span><textarea id="styleDesc" rows="3" maxlength="250" placeholder="Uslub tavsifi"></textarea></label>
+                <div class="f-row">
+                  <label class="f"><span>Narx (so'm)</span><input type="number" id="stylePrice" min="0" step="1000" value="120000" required></label>
+                  <label class="f"><span>Yorliq</span><input id="styleTag" maxlength="40" placeholder="Eng mashhur"></label>
+                </div>
+                <label class="f"><span>Surat manzili</span><input id="styleImage" maxlength="200" value="images/style-fade.jpg" placeholder="images/style-fade.jpg"></label>
+                <label class="f"><span>Yoki yangi surat yuklash</span><input type="file" id="styleFile" accept="image/jpeg,image/png,image/webp,image/gif"></label>
+                <p class="hint">Mavjud suratlar: style-fade, style-undercut, style-pompadour, style-buzz, style-slick, style-curly (.jpg). Yuklangan suratlar serverga saqlanadi.</p>
+                <button type="submit" class="btn btn-primary" id="styleSubmit">Qo'shish</button>
+              </form>
+            </div>
+            <div class="panel">
+              <div class="panel-head"><h2>Uslublar ro'yxati</h2><span class="count-chip" id="styleCount">0</span></div>
+              <div class="table-wrap">
+                <table><thead><tr><th>Uslub</th><th>Tavsif</th><th>Narx</th><th></th></tr></thead>
+                  <tbody id="stylesTable"><tr><td colspan="4" class="empty">Yuklanmoqda...</td></tr></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Ustalar -->
+        <section class="view" id="view-barbers">
+          <div class="two-col">
+            <div class="panel">
+              <div class="panel-head"><h2 id="barberFormTitle">Yangi usta qo'shish</h2><button type="button" class="btn btn-outline btn-sm" id="barberCancel" hidden>Bekor qilish</button></div>
+              <form class="crud-form" id="barberForm">
+                <label class="f"><span>Ism</span><input id="barberName" required maxlength="60" placeholder="Usta ismi"></label>
+                <label class="f"><span>Ixtisosi</span><input id="barberSpecialty" maxlength="100" placeholder="Masalan: soch va styling"></label>
+                <div class="f-row">
+                  <label class="f"><span>Bosh harflar</span><input id="barberInitials" maxlength="3" placeholder="AZ" style="text-transform:uppercase"></label>
+                  <label class="f"><span>Rang</span><input type="color" id="barberColor" value="#0d9488"></label>
+                </div>
+                <button type="submit" class="btn btn-primary" id="barberSubmit">Qo'shish</button>
+              </form>
+            </div>
+            <div class="panel">
+              <div class="panel-head"><h2>Ustalar ro'yxati</h2><span class="count-chip" id="barberCount">0</span></div>
+              <div class="table-wrap">
+                <table><thead><tr><th>Usta</th><th>Ixtisosi</th><th></th></tr></thead>
+                  <tbody id="barbersTable"><tr><td colspan="3" class="empty">Yuklanmoqda...</td></tr></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Sozlamalar -->
+        <section class="view" id="view-settings">
+          <div class="settings-grid">
+            <form class="panel settings-form" id="settingsForm">
+              <div class="panel-head"><h2>Sartaroshxona ma'lumotlari</h2></div>
+              <label class="f"><span>Sayt nomi</span><input id="setShopName" maxlength="60" required></label>
+              <label class="f"><span>Telefon</span><input id="setPhone" maxlength="40" required></label>
+              <label class="f"><span>Manzil</span><input id="setAddress" maxlength="120" required></label>
+              <div class="f-row">
+                <label class="f"><span>Ish boshlanishi</span><input type="time" id="setOpen" required></label>
+                <label class="f"><span>Ish tugashi</span><input type="time" id="setClose" required></label>
+              </div>
+              <label class="f"><span>Bron oraligi (daqiqa)</span><select id="setSlot"><option value="15">15 daqiqa</option><option value="30">30 daqiqa</option><option value="45">45 daqiqa</option><option value="60">60 daqiqa</option></select></label>
+              <div class="f">
+                <span>Ish kunlari</span>
+                <div class="days" id="setDays">
+                  <label><input type="checkbox" value="1"> Du</label>
+                  <label><input type="checkbox" value="2"> Se</label>
+                  <label><input type="checkbox" value="3"> Ch</label>
+                  <label><input type="checkbox" value="4"> Pa</label>
+                  <label><input type="checkbox" value="5"> Ju</label>
+                  <label><input type="checkbox" value="6"> Sh</label>
+                  <label><input type="checkbox" value="0"> Ya</label>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary">Saqlash</button>
+            </form>
+
+            <form class="panel settings-form" id="passwordForm">
+              <div class="panel-head"><h2>Parolni o'zgartirish</h2></div>
+              <label class="f"><span>Joriy parol</span><input type="password" id="currentPassword" required></label>
+              <label class="f"><span>Yangi parol</span><input type="password" id="newPassword" minlength="6" required placeholder="Kamida 6 belgi"></label>
+              <button type="submit" class="btn btn-outline">Parolni yangilash</button>
+              <p class="hint">Standart parol: <code>admin123</code>. Xavfsizlik uchun uni o'zgartiring.</p>
+            </form>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/admin.js?v=5"></script>
+</body>
+</html>
